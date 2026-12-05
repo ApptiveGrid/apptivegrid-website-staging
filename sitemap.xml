@@ -369,6 +369,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apptivegrid.github.io/apptivegrid-website-staging/apptiveteams-doku/" />
   </url>
   <url>
+    <loc>https://apptivegrid.github.io/apptivegrid-website-staging/brand-kit/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apptivegrid.github.io/apptivegrid-website-staging/brand-kit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://apptivegrid.github.io/apptivegrid-website-staging/en/brand-kit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apptivegrid.github.io/apptivegrid-website-staging/brand-kit/" />
+  </url>
+  <url>
+    <loc>https://apptivegrid.github.io/apptivegrid-website-staging/en/brand-kit/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apptivegrid.github.io/apptivegrid-website-staging/brand-kit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://apptivegrid.github.io/apptivegrid-website-staging/en/brand-kit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apptivegrid.github.io/apptivegrid-website-staging/brand-kit/" />
+  </url>
+  <url>
     <loc>https://apptivegrid.github.io/apptivegrid-website-staging/abuse/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
