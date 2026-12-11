@@ -1,0 +1,1 @@
+import"./hoisted.DSRdl0kR.js";window.matchMedia("(prefers-reduced-motion: reduce)").matches&&document.querySelectorAll("[data-hero-video]").forEach(e=>{e.removeAttribute("autoplay"),e.pause(),e.controls=!0});
